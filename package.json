@@ -1,0 +1,14 @@
+{
+  "name": "gavriel-sharabi-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Gavriel Sharabi — one-page portfolio (HTML) and its PDF export.",
+  "type": "module",
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "pdf": "node scripts/build-pdf.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

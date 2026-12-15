@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# Raw source files (draft images, Paper exports, app icons). The site uses the optimized copies in docs/img.
+assets/
